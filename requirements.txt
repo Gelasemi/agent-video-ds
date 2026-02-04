@@ -1,0 +1,19 @@
+# GlobeCast AI - Dépendances principales
+python>=3.9
+dataclasses
+typing-extensions
+python-dotenv
+pydantic
+aiohttp
+asyncio
+
+# APIs externes (optionnelles)
+openai
+elevenlabs
+stability-sdk
+replicate
+
+# Utilitaires
+pillow
+moviepy
+ffmpeg-python
